@@ -11,3 +11,5 @@ __pycache__/
 
 # Local database (optional, but recommended so you don't commit test data)
 db.sqlite3
+# Local pdf files
+*.pdf
